@@ -1,1 +1,1 @@
-Welcome to the manuals wiki!
+# Welcome to the manuals wiki!
